@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MovieCollection.API/MovieCollection.API.csproj" />
+  <Project Path="MovieCollection.MVC/MovieCollection.MVC.csproj" />
+</Solution>
