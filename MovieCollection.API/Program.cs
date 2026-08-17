@@ -65,6 +65,13 @@ builder.Services.AddControllers() // უსასრულო ციკლს �
 
 var app = builder.Build();
 
+// მონაცემების დამატება წინასწარი დატასთვის
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<MovieDbContext>();
+    await DbSeeder.SeedAsync(context);
+}
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
